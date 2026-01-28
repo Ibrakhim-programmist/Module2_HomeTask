@@ -1,5 +1,5 @@
-namespace LabWork
-{  
+
+
     public class Logger
     {
         public void Log(string msg, string type)
@@ -129,4 +129,4 @@ namespace LabWork
                             rep.GeneratePdf();
         }
     }
-}
+
